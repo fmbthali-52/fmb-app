@@ -27,6 +27,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import com.fmb.thali.cloud.AppReleaseInfo
 import com.fmb.thali.cloud.AppUpdateHelper
+import com.fmb.thali.cloud.FlavorConfig
 import com.fmb.thali.cloud.UpdateInstallOutcome
 import kotlinx.coroutines.launch
 
@@ -88,7 +89,7 @@ fun AppUpdateDialog(
         }
         if (needsPermission) {
           Text(
-            text = "Enable \"Allow from this source\" in Android Settings for FMB Thali, then return here and tap Install Downloaded APK.",
+            text = "Enable \"Allow from this source\" in Android Settings for ${FlavorConfig.appDisplayName}, then return here and tap Install Downloaded APK.",
             style = MaterialTheme.typography.bodySmall,
             color = MaterialTheme.colorScheme.primary,
             fontWeight = FontWeight.Medium,
